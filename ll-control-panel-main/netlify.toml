@@ -1,6 +1,6 @@
 [build]
-  publish = "ll-control-panel-main"
-  command = "node scripts/generate-env.js"
+  publish = "."
+  command = "node ../scripts/generate-env.js"
 
   [build.environment]
     NODE_VERSION = "20"
