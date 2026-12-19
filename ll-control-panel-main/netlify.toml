@@ -1,80 +1,40 @@
-headersOrigin = "inline"
-redirectsOrigin = "inline"
-
-[functions]
-
-  [functions."*"]
-
-[[plugins]]
-origin = "config"
-package = "@netlify/plugin-nextjs"
-
-  [plugins.inputs]
-
 [build]
-publish = "/home/ubuntu/workspace/asaad-projects/asaad.LL-main/.next"
-publishOrigin = "config"
-commandOrigin = "config"
-command = "pnpm build"
+  publish = "ll-control-panel-main"
+  command = "node scripts/generate-env.js"
 
   [build.environment]
-
-  [build.processing]
-
-    [build.processing.css]
-
-    [build.processing.html]
-
-    [build.processing.images]
-
-    [build.processing.js]
-
-  [build.services]
+    NODE_VERSION = "20"
 
 [[headers]]
-for = "/_next/static/*"
+  for = "/_next/static/*"
 
   [headers.values]
-  Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=31536000, immutable"
 
 [[redirects]]
-from = "/_next/image"
-to = "/.netlify/images?url=:url&w=:width&q=:quality"
-status = 200
-force = false
+  from = "/_next/image"
+  to = "/.netlify/images?url=:url&w=:width&q=:quality"
+  status = 200
+  force = false
 
   [redirects.query]
-  url = ":url"
-  w = ":width"
-  q = ":quality"
-
-  [redirects.conditions]
-
-  [redirects.headers]
+    url = ":url"
+    w = ":width"
+    q = ":quality"
 
 [[redirects]]
-from = "/_ipx/*"
-to = "/.netlify/images?url=:url&w=:width&q=:quality"
-status = 200
-force = false
+  from = "/_ipx/*"
+  to = "/.netlify/images?url=:url&w=:width&q=:quality"
+  status = 200
+  force = false
 
   [redirects.query]
-  url = ":url"
-  w = ":width"
-  q = ":quality"
-
-  [redirects.conditions]
-
-  [redirects.headers]
+    url = ":url"
+    w = ":width"
+    q = ":quality"
 
 [[redirects]]
-from = "/_next/image"
-to = "/.netlify/images"
-status = 200
-force = false
-
-  [redirects.query]
-
-  [redirects.conditions]
-
-  [redirects.headers]
+  from = "/_next/image"
+  to = "/.netlify/images"
+  status = 200
+  force = false

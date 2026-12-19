@@ -1,0 +1,8 @@
+.env
+.env.local
+.env.*.local
+env.js
+env.json
+_headers
+node_modules/
+.DS_Store
